@@ -101,3 +101,15 @@ Skills: Excel | SQL | Power BI | Python | Tableau
 ---
 
 ⭐ If you find this project interesting, feel free to explore the repository!
+
+
+
+## 🖥️ Dashboard Preview
+
+### 1. Movie Dashboard Overview
+
+![Movie Dashboard Overview](Movie-Dashboard-Overview.png)
+
+### 2. Movie Dashboard Analysis
+
+![Movie Dashboard Analysis](Movie-Dashboard-Analysis.png)
