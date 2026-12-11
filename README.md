@@ -108,8 +108,8 @@ Skills: Excel | SQL | Power BI | Python | Tableau
 
 ### 1. Movie Dashboard Overview
 
-![Movie Dashboard Overview](Movie-Dashboard-Overview.png)
+![Movie Dashboard Overview](Movie-Dashboard-Overview.jpg)
 
 ### 2. Movie Dashboard Analysis
 
-![Movie Dashboard Analysis](Movie-Dashboard-Analysis.png)
+![Movie Dashboard Analysis](Movie-Dashboard-Analysis.jpg)
